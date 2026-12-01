@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:36:11Z",
+  "updated_at": "2026-12-01T02:25:07Z",
   "reserve_address": "0x9A709B7B69EA42D5eeb1ceBC48674C69E1569eC6",
   "link_token_address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
   "market": {
-    "link_usd": 9.06,
-    "market_cap_usd": 6945109886.0,
+    "link_usd": 9.33,
+    "market_cap_usd": 7152018969.0,
     "circulating_supply_link": 766849970.424884,
     "source": "CoinGecko",
-    "quoted_at": "2026-11-30T08:36:11Z"
+    "quoted_at": "2026-12-01T02:25:07Z"
   },
   "reserve": {
     "balance_link": 6927210.457125321,
     "net_transfer_link": 6927210.457125319,
     "reconciled": true,
     "reconciliation_difference_link": 2e-09,
-    "usd_value": 62760526.74,
+    "usd_value": 64630873.56,
     "market_cap_share_pct": 0.9037,
     "supply_share_pct": 0.9033
   },
