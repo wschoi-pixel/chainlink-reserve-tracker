@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T22:58:08Z",
+  "updated_at": "2026-12-11T15:17:43Z",
   "reserve_address": "0x9A709B7B69EA42D5eeb1ceBC48674C69E1569eC6",
   "link_token_address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
   "market": {
-    "link_usd": 7.21,
-    "market_cap_usd": 5531068810.0,
+    "link_usd": 6.94,
+    "market_cap_usd": 5323974112.0,
     "circulating_supply_link": 766849970.424884,
     "source": "CoinGecko",
-    "quoted_at": "2026-12-10T22:58:08Z"
+    "quoted_at": "2026-12-11T15:17:43Z"
   },
   "reserve": {
     "balance_link": 7214030.314620127,
     "net_transfer_link": 7214030.314620125,
     "reconciled": true,
     "reconciliation_difference_link": 2e-09,
-    "usd_value": 52013158.57,
+    "usd_value": 50065370.38,
     "market_cap_share_pct": 0.9404,
     "supply_share_pct": 0.9407
   },
@@ -31,7 +31,7 @@
     "timestamp": "2026-12-10T16:34:35Z",
     "direction": "in",
     "link": 152137.390155013,
-    "usd_estimate": 1114312.47,
+    "usd_estimate": 1114312.51,
     "entry_count": 1
   },
   "events": [
@@ -1073,7 +1073,7 @@
       "direction": "in",
       "link": 152137.390155013,
       "usd_price_at_transfer": 7.324383,
-      "usd_estimate": 1114312.47
+      "usd_estimate": 1114312.51
     }
   ],
   "transactions": [
@@ -1906,7 +1906,7 @@
       "timestamp": "2026-12-10T16:34:35Z",
       "direction": "in",
       "link": 152137.390155013,
-      "usd_estimate": 1114312.47,
+      "usd_estimate": 1114312.51,
       "entry_count": 1
     }
   ],
@@ -2496,7 +2496,7 @@
       "date": "2026-12-10",
       "link_in": 152137.390155,
       "link_out": 0.0,
-      "usd_in_estimate": 1114312.47,
+      "usd_in_estimate": 1114312.51,
       "balance_link": 7214030.31462
     }
   ]
