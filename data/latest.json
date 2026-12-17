@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T13:19:10Z",
+  "updated_at": "2026-12-17T22:11:34Z",
   "reserve_address": "0x9A709B7B69EA42D5eeb1ceBC48674C69E1569eC6",
   "link_token_address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
   "market": {
-    "link_usd": 7.48,
-    "market_cap_usd": 5736203127.0,
+    "link_usd": 7.64,
+    "market_cap_usd": 5861936941.0,
     "circulating_supply_link": 766849970.424884,
     "source": "CoinGecko",
-    "quoted_at": "2026-12-17T13:19:10Z"
+    "quoted_at": "2026-12-17T22:11:33Z"
   },
   "reserve": {
-    "balance_link": 7214030.314620127,
-    "net_transfer_link": 7214030.314620125,
+    "balance_link": 7365606.434749326,
+    "net_transfer_link": 7365606.434749324,
     "reconciled": true,
     "reconciliation_difference_link": 2e-09,
-    "usd_value": 53960946.75,
-    "market_cap_share_pct": 0.9407,
-    "supply_share_pct": 0.9407
+    "usd_value": 56273233.16,
+    "market_cap_share_pct": 0.96,
+    "supply_share_pct": 0.9605
   },
   "history": {
     "start": "2025-07-31",
-    "event_count": 104,
-    "tx_count": 104,
+    "event_count": 105,
+    "tx_count": 105,
     "unpriced_inflow_events": 0,
     "complete": true
   },
   "last_deposit": {
-    "tx_hash": "0x5b9f05558c8cfd0dcd4f4b92c19a7ebe24f1886d47ded5dca765daa09d2cb940",
-    "timestamp": "2026-12-10T16:34:35Z",
+    "tx_hash": "0x9e6317072a1fcc34115bf27bff462c59b38a9f2cf8cfd94be28110f1a44053ce",
+    "timestamp": "2026-12-17T16:34:35Z",
     "direction": "in",
-    "link": 152137.390155013,
-    "usd_estimate": 1114312.51,
+    "link": 151576.120129199,
+    "usd_estimate": 1142883.95,
     "entry_count": 1
   },
   "events": [
@@ -1074,6 +1074,16 @@
       "link": 152137.390155013,
       "usd_price_at_transfer": 7.324383,
       "usd_estimate": 1114312.51
+    },
+    {
+      "id": "0x9e6317072a1fcc34115bf27bff462c59b38a9f2cf8cfd94be28110f1a44053ce:682",
+      "tx_hash": "0x9e6317072a1fcc34115bf27bff462c59b38a9f2cf8cfd94be28110f1a44053ce",
+      "log_index": 682,
+      "timestamp": "2026-12-17T16:34:35Z",
+      "direction": "in",
+      "link": 151576.120129199,
+      "usd_price_at_transfer": 7.54,
+      "usd_estimate": 1142883.95
     }
   ],
   "transactions": [
@@ -1908,6 +1918,14 @@
       "link": 152137.390155013,
       "usd_estimate": 1114312.51,
       "entry_count": 1
+    },
+    {
+      "tx_hash": "0x9e6317072a1fcc34115bf27bff462c59b38a9f2cf8cfd94be28110f1a44053ce",
+      "timestamp": "2026-12-17T16:34:35Z",
+      "direction": "in",
+      "link": 151576.120129199,
+      "usd_estimate": 1142883.95,
+      "entry_count": 1
     }
   ],
   "daily": [
@@ -2498,6 +2516,13 @@
       "link_out": 0.0,
       "usd_in_estimate": 1114312.51,
       "balance_link": 7214030.31462
+    },
+    {
+      "date": "2026-12-17",
+      "link_in": 151576.120129,
+      "link_out": 0.0,
+      "usd_in_estimate": 1142883.95,
+      "balance_link": 7365606.434749
     }
   ]
 }
